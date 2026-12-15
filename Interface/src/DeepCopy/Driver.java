@@ -10,7 +10,11 @@ public class Driver {
 		
 		clonedemp.address.city = "Hyd";
 		System.out.println("Driver.main()"+ emp.address.city);
-		System.out.println("Driver.main2()"+clonedemp.address.city);
+		System.out.println("Driver.main2()"+clonedemp.address.city); // nested obj doesnot change cz they have separate reference
+		
+		clonedemp.name="hari";
+		System.out.println("Driver.main()"+ emp.name);
+		System.out.println("Driver.main2()"+clonedemp.name);// level -1 obj also shared different reference
 
 	}
 
