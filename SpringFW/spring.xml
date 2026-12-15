@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+    <bean id="address1" class="springconcept.Address">
+    </bean>
+    <bean id="student1" class="springconcept.Student">
+    </bean>
+     <bean id="depart1" class="springconcepttwo.Department">
+    </bean>
+    
+    <!-- second bean Address -->
+    <bean id="address2" class="springconcept.Address">
+    </bean>
+
+</beans>
