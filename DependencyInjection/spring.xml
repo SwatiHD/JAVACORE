@@ -14,4 +14,23 @@
     </bean>
    
 
+<!-- Prodict information code-->
+	<bean id="product1" class="dinjection.ProductInformation">
+		<!-- setter injection for product id, name, price ad expired -->
+		
+		<property name="ProductId" value="1000"></property>
+		<property name="productName" value="iPhone"></property>
+		<property name="Price" value="30000"></property>
+		<property name="isExpired" value="false"></property>
+		
+	</bean>
+	<bean id="product2" class="dinjection.ProductInformation">
+		<!-- setter injection for product id, name, price ad expired -->
+		
+		<property name="ProductId" value="1001"></property>
+		<property name="productName" value="vivo max"></property>
+		<property name="Price" value="40000"></property>
+		<property name="isExpired" value="false"></property>
+		
+	</bean>
 </beans>

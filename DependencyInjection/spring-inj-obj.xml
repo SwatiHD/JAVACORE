@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- address setter injection -->
+    
+    <bean id="office" class="dinjectionobjects.Address">
+    
+    <!-- setter injection give name as per Address class declaration -->
+    	<property name="pincode" value="564771"></property>
+    	<property name="city" value="banaglore"></property>
+    	<property name="country" value="India"></property>
+    </bean>
+    
+     <bean id="addr" class="dinjectionobjects.Address">
+    
+    <!-- setter injection give name as per Address class declaration -->
+    	<property name="pincode" value="568871"></property>
+    	<property name="city" value="chennai"></property>
+    	<property name="country" value="US"></property>
+    </bean>
+     <bean id="employee" class="dinjectionobjects.Employee">
+    		<property name="id" value="1111"></property>
+    		<property name="name" value="swati"></property>
+    		<property name="salary" value="600000"></property>
+   			<!-- pass address obj into employee class using ref-->
+   			<property name="address" ref="addr"></property>
+    </bean>
+   
+</beans>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+   <bean id="cart1" class="constructorinjection.CartItems"></bean>
+   
+    <bean id="cart2" class="constructorinjection.CartItems">
+    <!-- this is considered as single value not list-->
+    	<constructor-arg value="Laptop, Mobile, Pen, Pencil"></constructor-arg> 
+    	<constructor-arg>
+    		<list>
+    			<value>Iphone</value>
+    			<value>Mobile</value>
+    			<value>Pen</value>
+    		</list>
+    	</constructor-arg>
+    </bean>
+</beans>

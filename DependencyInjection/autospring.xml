@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+  
+    
+   <bean id="product" class="autowiring.Product">
+   	<constructor-arg value="111"></constructor-arg>
+   	<constructor-arg value="Iphone16"></constructor-arg>
+   	<constructor-arg value="999999"></constructor-arg>
+   </bean>
+   
+   
+    <bean id="product2" class="autowiring.Product">
+   	<constructor-arg value="222"></constructor-arg>
+   	<constructor-arg value="Iphone16promax"></constructor-arg>
+   	<constructor-arg value="120000"></constructor-arg>
+   </bean>
+   
+   <!-- using ref product is injected into cart-->
+  <!--<bean id="cart" class="autowiring.Cart">
+   		<property name="noOfItems" value="5"></property>
+   		<property name="product" ref="product1"></property>
+   </bean> --> 
+   
+   <!-- autowiring without using ref product is injected into cart-->
+   <!-- checks byName (product:any dependency) in class Cart is present or not,, if present match byName(product) with bean id="product" above,, DI happens -->
+   <bean id="cart" class="autowiring.Cart" autowire="byName">
+   <!-- do it manually if no matching product2 property is present in Cart Class OR go to Product Class and add product2 property-->
+   		<property name="product" ref="product2"></property>
+   </bean>
+   
+</beans>
